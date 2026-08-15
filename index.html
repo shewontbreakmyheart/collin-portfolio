@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collin | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --accent: #38bdf8;
+      --muted: #94a3b8;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid #334155;
+      padding: 2.5rem;
+      border-radius: 1rem;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    h1 { margin: 0 0 0.5rem 0; font-size: 2rem; }
+    .tagline { color: var(--accent); font-weight: 600; margin-bottom: 1.5rem; }
+    p { color: var(--muted); line-height: 1.6; }
+    .badge-container { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .badge {
+      background: #334155;
+      color: var(--text);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Collin</h1>
+    <div class="tagline">High School Student & Developer</div>
+    <p>
+      Hi! I'm a Thai-Indonesian student currently attending <strong>Springfield School</strong> in Jakarta. 
+      I'm passionate about technology, programming, and building web projects.
+    </p>
+    <div class="badge-container">
+      <span class="badge">🇹🇭 Thai</span>
+      <span class="badge">🇮🇩 Indonesian</span>
+      <span class="badge">📍 Jakarta</span>
+      <span class="badge">🎓 Springfield School</span>
+    </div>
+  </div>
+</body>
+</html>
